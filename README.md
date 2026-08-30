@@ -1,6 +1,5 @@
 # SaasFit MVP
-
-Monólito modular multi-tenant para gerenciamento de academias. O workspace contém uma API REST Fastify/Prisma e uma aplicação Next.js responsiva.
+o SaasFit e um projeto para gerenciamento de academias. O workspace contém uma API REST Fastify/Prisma e uma aplicação Next.js responsiva.
 
 ## Stack
 
