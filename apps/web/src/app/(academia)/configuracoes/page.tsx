@@ -1,0 +1,1 @@
+export default function Page(){return <><h1>Configurações</h1><p className="subtitle">Dados e preferências da academia.</p><section className="card panel"><p>As configurações essenciais da academia serão administradas com segurança pelo perfil responsável.</p></section></>}

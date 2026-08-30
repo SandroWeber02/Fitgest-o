@@ -1,0 +1,2 @@
+'use client';
+import { ResourcePage } from '@/components/resource-page'; export default function Page(){return <ResourcePage title="Funcionários" subtitle="Equipe e funções da academia." endpoint="/funcionarios" columns={[{key:'nome',label:'Nome'},{key:'cargo',label:'Cargo'},{key:'telefone',label:'Telefone'},{key:'ativo',label:'Status',render:(r)=><span className="badge">{r.ativo?'Ativo':'Inativo'}</span>}]}/>}

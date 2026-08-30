@@ -1,0 +1,3 @@
+'use client'; import Link from 'next/link'; import { useRouter } from 'next/navigation';
+const links=[['Início','/aluno/dashboard'],['Meu treino','/aluno/treino'],['Mensalidades','/aluno/mensalidades'],['Aulas','/aluno/aulas'],['Meu perfil','/aluno/perfil']];
+export function StudentShell({children}:{children:React.ReactNode}){const router=useRouter();return <div className="shell"><aside className="sidebar"><div className="brand">Saas<span>Fit</span></div><nav className="nav">{links.map(([n,h])=><Link href={h!} key={h}>{n}</Link>)}<a href="#" onClick={(e)=>{e.preventDefault();localStorage.removeItem('saasfit_access_token');router.push('/login')}}>Sair</a></nav></aside><main className="content">{children}</main></div>}

@@ -1,0 +1,2 @@
+'use client';
+import { ResourcePage } from '@/components/resource-page'; const money=(v:unknown)=>new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'}).format(Number(v)); export default function Page(){return <ResourcePage title="Planos" subtitle="Planos comerciais da academia." endpoint="/planos" columns={[{key:'nome',label:'Plano'},{key:'valor',label:'Valor',render:(r)=>money(r.valor)},{key:'duracaoMeses',label:'Duração',render:(r)=>`${r.duracaoMeses} meses`},{key:'ativo',label:'Status',render:(r)=><span className="badge">{r.ativo?'Ativo':'Inativo'}</span>}]}/>}

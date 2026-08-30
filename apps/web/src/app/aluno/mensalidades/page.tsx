@@ -1,0 +1,2 @@
+'use client';
+import {ResourcePage} from '@/components/resource-page';export default function Page(){return <ResourcePage title="Minhas mensalidades" subtitle="Consulte vencimentos e pagamentos." endpoint="/meu/mensalidades" columns={[{key:'vencimento',label:'Vencimento',render:r=>new Date(String(r.vencimento)).toLocaleDateString('pt-BR')},{key:'valor',label:'Valor',render:r=>new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'}).format(Number(r.valor))},{key:'status',label:'Status',render:r=><span className="badge">{String(r.status)}</span>}]}/>}

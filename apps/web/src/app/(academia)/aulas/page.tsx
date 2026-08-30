@@ -1,0 +1,2 @@
+'use client';
+import { ResourcePage } from '@/components/resource-page'; export default function Page(){return <ResourcePage title="Aulas" subtitle="Calendário de atividades coletivas." endpoint="/aulas" columns={[{key:'nome',label:'Aula'},{key:'professor',label:'Professor',render:(r)=>String((r.professor as {nome:string}|null)?.nome??'—')},{key:'capacidade',label:'Capacidade'},{key:'horarios',label:'Horários',render:(r)=>`${(r.horarios as unknown[]).length} horário(s)`}]}/>}

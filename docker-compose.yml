@@ -1,0 +1,19 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: saasfit
+      POSTGRES_USER: saasfit
+      POSTGRES_PASSWORD: saasfit
+    ports:
+      - "5432:5432"
+    volumes:
+      - saasfit_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U saasfit -d saasfit"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  saasfit_pgdata:

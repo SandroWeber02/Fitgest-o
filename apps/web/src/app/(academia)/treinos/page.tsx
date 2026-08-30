@@ -1,0 +1,2 @@
+'use client';
+import { ResourcePage } from '@/components/resource-page'; export default function Page(){return <ResourcePage title="Treinos" subtitle="Fichas de treino dos alunos." endpoint="/treinos" columns={[{key:'nome',label:'Ficha'},{key:'aluno',label:'Aluno',render:(r)=>String((r.aluno as {nome:string}).nome)},{key:'professor',label:'Professor',render:(r)=>String((r.professor as {nome:string}|null)?.nome??'—')},{key:'ativo',label:'Status',render:(r)=><span className="badge">{r.ativo?'Ativo':'Inativo'}</span>}]}/>}

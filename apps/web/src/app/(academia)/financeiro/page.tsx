@@ -1,0 +1,2 @@
+'use client';
+import { ResourcePage } from '@/components/resource-page'; const money=(v:unknown)=>new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'}).format(Number(v)); export default function Page(){return <ResourcePage title="Financeiro" subtitle="Despesas e controle gerencial." endpoint="/despesas" columns={[{key:'descricao',label:'Descrição'},{key:'categoria',label:'Categoria'},{key:'valor',label:'Valor',render:(r)=>money(r.valor)},{key:'status',label:'Status',render:(r)=><span className="badge">{String(r.status)}</span>}]}/>}
